@@ -1,0 +1,37 @@
+<!-- Header Main -->
+<div class="header-main">
+    <div class="container">
+        <a href="#home" class="logo">Phone<span>Cases</span></a>
+        
+        <div class="search-bar">
+            <input type="text" placeholder="Search for phone cases, brands, models..." id="searchInput">
+            <button onclick="searchProducts()">🔍 Search</button>
+        </div>
+        
+        <div class="header-icons">
+            <button class="icon-btn" onclick="toggleWishlist()">
+                <span>❤️</span>
+                <span class="badge" id="wishlistCount">0</span>
+            </button>
+            <button class="icon-btn" onclick="toggleCart()">
+                <span>🛒</span>
+                <span class="badge" id="cartCount">0</span>
+            </button>
+        </div>
+        
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+    </div>
+</div>
+
+<!-- Navigation Menu -->
+<nav class="nav-menu" id="navMenu">
+    <ul>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#products" class="nav-link">Shop</a></li>
+        <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+        <li><a href="#deals" class="nav-link">Deals</a></li>
+        <li><a href="#brands" class="nav-link">Brands</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+</nav>

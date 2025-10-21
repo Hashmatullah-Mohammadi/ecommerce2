@@ -5,29 +5,304 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./assets/css/style.css">
     <link rel="stylesheet" href="./assets/css/responsive.css">
-    <title>Ecommerce</title>
+    <title>PhoneCases - Premium Protection for Your Device</title>
+    <meta name="description" content="Shop premium phone cases with free shipping. Protect your device with style.">
 </head>
 <body>
 
     <!-- header start -->
-     <header id="header"></header>
-    <!-- header end - -->
+    <header id="header"></header>
+    <!-- header end -->
 
     <!-- main container start ========= -->
-     <main class="container">
-        sections you need to create hear
-     </main>
+    <main id="home">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Premium Phone Cases for <span>Every Style</span></h1>
+                        <p>Protect your device with our collection of high-quality, stylish phone cases. Free shipping on orders over $50!</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" onclick="scrollToProducts()">🛍️ Shop Now</button>
+                            <button class="btn btn-secondary">📱 View Collections</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🚚</div>
+                        <h3>Free Shipping</h3>
+                        <p>Free delivery on all orders over $50</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Premium Quality</h3>
+                        <p>Military-grade protection guaranteed</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">↩️</div>
+                        <h3>30-Day Returns</h3>
+                        <p>Not satisfied? Get a full refund</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💳</div>
+                        <h3>Secure Payment</h3>
+                        <p>100% secure checkout process</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section" id="products">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Phone Cases</h2>
+                    <p>Discover our best-selling protection with style</p>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="filters-bar">
+                    <button class="filter-btn active" data-filter="all">All Cases</button>
+                    <button class="filter-btn" data-filter="premium">Premium</button>
+                    <button class="filter-btn" data-filter="clear">Clear</button>
+                    <button class="filter-btn" data-filter="leather">Leather</button>
+                    <button class="filter-btn" data-filter="rugged">Rugged</button>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be loaded by JavaScript -->
+                </div>
+
+                <div class="load-more">
+                    <button class="btn btn-primary" id="loadMoreBtn" style="display: none;">Load More Products</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Arrivals Section -->
+        <section class="new-arrivals-section" id="new-arrivals">
+            <div class="container">
+                <div class="section-header">
+                    <h2>New Arrivals</h2>
+                    <p>Check out our latest phone case designs</p>
+                </div>
+                <div class="arrivals-grid">
+                    <div class="arrival-card">
+                        <div class="arrival-badge">Just In</div>
+                        <img src="./assets/images/magsafe clear.webp" alt="New Arrival">
+                        <h3>MagSafe Clear Case</h3>
+                        <p class="arrival-price">$39.99</p>
+                        <button class="btn btn-primary" onclick="addToCart(9)">Add to Cart</button>
+                    </div>
+                    <div class="arrival-card">
+                        <div class="arrival-badge">Just In</div>
+                        <img src="./assets/images/carbon luxury.webp" alt="New Arrival">
+                        <h3>Carbon Fiber Luxury</h3>
+                        <p class="arrival-price">$69.99</p>
+                        <button class="btn btn-primary" onclick="addToCart(11)">Add to Cart</button>
+                    </div>
+                    <div class="arrival-card">
+                        <div class="arrival-badge">Just In</div>
+                        <img src="./assets/images/minimalist.webp" alt="New Arrival">
+                        <h3>Minimalist Thin</h3>
+                        <p class="arrival-price">$24.99</p>
+                        <button class="btn btn-primary" onclick="addToCart(8)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deals Section -->
+        <section class="deals-section" id="deals">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Special Deals</h2>
+                    <p>Limited time offers - Don't miss out!</p>
+                </div>
+                <div class="deals-grid">
+                    <div class="deal-card">
+                        <div class="deal-badge">50% OFF</div>
+                        <img src="./assets/images/leather.jpeg" alt="Deal">
+                        <h3>Premium Leather Case</h3>
+                        <div class="deal-prices">
+                            <span class="deal-old-price">$69.99</span>
+                            <span class="deal-new-price">$49.99</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="addToCart(2)">Grab Deal</button>
+                    </div>
+                    <div class="deal-card">
+                        <div class="deal-badge">40% OFF</div>
+                        <img src="./assets/images/heavy duty.jpg" alt="Deal">
+                        <h3>Heavy Duty Protection</h3>
+                        <div class="deal-prices">
+                            <span class="deal-old-price">$74.99</span>
+                            <span class="deal-new-price">$54.99</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="addToCart(10)">Grab Deal</button>
+                    </div>
+                    <div class="deal-card">
+                        <div class="deal-badge">35% OFF</div>
+                        <img src="./assets/images/leather flip.jpg" alt="Deal">
+                        <h3>Leather Folio Case</h3>
+                        <div class="deal-prices">
+                            <span class="deal-old-price">$89.99</span>
+                            <span class="deal-new-price">$64.99</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="addToCart(7)">Grab Deal</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brands Section -->
+        <section class="brands-section" id="brands">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Compatible Brands</h2>
+                    <p>We support all major smartphone brands</p>
+                </div>
+                <div class="brands-grid">
+                    <div class="brand-card">
+                        <h3>📱 Apple</h3>
+                        <p>iPhone 15, 14, 13, 12 Series</p>
+                    </div>
+                    <div class="brand-card">
+                        <h3>📱 Samsung</h3>
+                        <p>Galaxy S24, S23, S22 Series</p>
+                    </div>
+                    <div class="brand-card">
+                        <h3>📱 Google</h3>
+                        <p>Pixel 8, 7, 6 Series</p>
+                    </div>
+                    <div class="brand-card">
+                        <h3>📱 OnePlus</h3>
+                        <p>OnePlus 11, 10, 9 Series</p>
+                    </div>
+                    <div class="brand-card">
+                        <h3>📱 Xiaomi</h3>
+                        <p>Mi 13, 12, 11 Series</p>
+                    </div>
+                    <div class="brand-card">
+                        <h3>📱 Huawei</h3>
+                        <p>P60, P50, Mate Series</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>About PhoneCases</h2>
+                        <p>Since 2015, we've been dedicated to providing the finest phone protection with timeless style. Our vintage-inspired designs combine classic aesthetics with modern functionality.</p>
+                        <p>Each case is crafted with premium materials, ensuring your device stays protected while making a statement. We believe in quality over quantity, sustainability, and customer satisfaction.</p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <h3>50K+</h3>
+                                <p>Happy Customers</p>
+                            </div>
+                            <div class="stat">
+                                <h3>500+</h3>
+                                <p>Unique Designs</p>
+                            </div>
+                            <div class="stat">
+                                <h3>98%</h3>
+                                <p>Satisfaction Rate</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <p>Have questions? We'd love to hear from you</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-form">
+                        <form onsubmit="handleContactForm(event)">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <h3>📧 Email</h3>
+                            <p>support@phonecases.com</p>
+                        </div>
+                        <div class="info-item">
+                            <h3>📞 Phone</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                        <div class="info-item">
+                            <h3>📍 Address</h3>
+                            <p>123 Vintage Street<br>Classic City, CC 12345</p>
+                        </div>
+                        <div class="info-item">
+                            <h3>⏰ Hours</h3>
+                            <p>Mon-Fri: 9AM - 6PM<br>Sat-Sun: 10AM - 4PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
     <!-- main container end ============ -->
 
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>🛒 Shopping Cart</h3>
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be loaded here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
 
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" onclick="scrollToTop()" title="Back to top">↑</button>
 
-     <!-- footer start -->
+    <!-- footer start -->
     <footer id="footer"></footer>
-     <!-- footer end  --->
+    <!-- footer end  --->
 
-    
     <!-- script link -->
-     <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/script.js"></script>
 
 </body>
 </html>
